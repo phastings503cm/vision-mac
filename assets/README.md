@@ -3,7 +3,8 @@
 `screenshot.png` is referenced from the top of the project README, and `screenshots/` holds the
 other scenes it links to (the chat with its tasks, a busy chat's tasks, the Prompts timeline, all prompts,
 background activity, code mode's chat-first layouts, the setup wizard, Settings ▸ AI Models).
-`logo/` holds the app icon (`AppIcon.icns`), the in-app logo (`logo.png`), and the source `logo.svg`;
+`logo/` holds the app icon (`AppIcon.icns`), the in-app logo (`logo.png`), and the source artwork `logo-source.png`
+(both are made from it by `scripts/make-icons.py` in vision-windows, which writes the Windows and macOS icons together);
 `bundle.sh` copies the first two into the app bundle.
 
 ## Regenerating the screenshots (the easy way)
